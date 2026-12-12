@@ -5,9 +5,9 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=websitechahiye" alt="websitechahiye" /></a> </p>
 
-- 🔭 I’m currently working on [Jobfindd](www.jobfindd.com)
+- 🔭 I’m currently working on [ShiftChahiye](www.ShiftChahiye.com) and [Just2Link](www.Just2Link.com) 
 
-- 🌱 I’m currently learning **Next.js, TypeScript & Three.js, Python, AI Integration & System Design**
+- 🌱 I’m currently learning and working **Next.js, TypeScript & Three.js, Python, AI Integration & System Design**
 
 - 👯 I’m looking to collaborate on [Open-source projects, SaaS products & innovative web applications](www.websitechahiye.in)
 
